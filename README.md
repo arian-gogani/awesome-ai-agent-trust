@@ -34,6 +34,7 @@ AI agents are about to manage trillions in economic activity. Right now they get
 
 - **[Agent Governance Toolkit](https://github.com/microsoft/agent-governance-toolkit)** - Microsoft's open-source runtime security toolkit for AI agents. Includes bilateral receipt primitives for behavioral evidence.
 - **[Asqav](https://github.com/asqav/asqav)** - Cryptographic audit trails for AI agent actions. Runtime behavioral evidence with tamper-evident logging.
+- **[NeoMundi Evidence Gateway](https://github.com/neomundi-io/neomundi-evidence-gateway)** - Checks the integrity of exported AI runtime evidence archives against a published specification and conformance corpus.
 - **[OpenLineage](https://github.com/OpenLineage/OpenLineage)** - Linux Foundation project for data lineage. The AgentAttributionRunFacet extends lineage events to carry agent behavioral attestation data.
 - **[Mycelium Trails](https://github.com/giskard09/argentum-core)** - On-chain anchoring for agent action receipts on Base/Arbitrum. Provides external timestamp proof independent of the agent runtime.
 
